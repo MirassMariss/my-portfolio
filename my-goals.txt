@@ -3,3 +3,7 @@ Build and deploy my personal portfolio website.
 Combine my UI/UX design skills with front-end development.
 Work on real-world international freelance projects.
 Improve my English level to B2/C1.
+Build real JavaScript fluency
+Make Git habits second nature
+Ship end-to-end builds
+...
